@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/17BubbleSorting` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBubbleSorting`](https://github.com/YuZhangWang/CppBubbleSorting) |
-| 配套博客 | [冒泡排序](https://yuzhang.wang/project-cpp-bubble-sorting/) |
+| 配套博客 | [冒泡排序](https://yuzhang.wang/181-cpp-bubble-sorting/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Bubble(char GA[])
 
 ## 相关文章
 
-- 博客文章：[冒泡排序](https://yuzhang.wang/project-cpp-bubble-sorting/)
+- 博客文章：[冒泡排序](https://yuzhang.wang/181-cpp-bubble-sorting/)
 - GitHub 仓库：[CppBubbleSorting](https://github.com/YuZhangWang/CppBubbleSorting)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
